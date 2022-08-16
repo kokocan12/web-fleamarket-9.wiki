@@ -75,4 +75,6 @@ sudo npm i pm2 -g
 sudo pm2 start npm --name "server" -- run start:prod
 ```
 
+
+## 삽질의 흔적
 ![image](https://user-images.githubusercontent.com/6129764/184833173-7478f30a-27f8-4835-9714-8b098f29dd6d.png)
