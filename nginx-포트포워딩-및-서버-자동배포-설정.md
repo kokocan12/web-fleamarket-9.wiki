@@ -33,14 +33,18 @@ sudo touch /etc/nginx/sites-available/myapp.conf
 ```
 server {
   listen 80;
-  location / {
-    root   /home/user/myapp/build;
-    index  index.html index.htm;
-    try_files $uri $uri/ /index.html;
-  }
-  
   location /api {
-    proxy_pass http://[서버 url];
+    proxy_pass http://127.0.0.1:4000/;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection 'upgrade';
+    proxy_set_header Host $host;
+    proxy_cache_bypass $http_upgrade;
+  }
+  location / {
+    root   /home/ubuntu/web-fleamarket-9/client/build;
+    index  index.html index.htm;
+    try_files $uri /index.html;
   }
 }
 ```
