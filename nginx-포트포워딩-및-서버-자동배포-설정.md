@@ -34,9 +34,13 @@ sudo touch /etc/nginx/sites-available/myapp.conf
 server {
   listen 80;
   location / {
-    root   /home/hanumoka/examples/myapp/build;
+    root   /home/user/myapp/build;
     index  index.html index.htm;
-    try_files $uri /index.html;
+    try_files $uri $uri/ /index.html;
+  }
+  
+  location /api {
+    proxy_pass http://[서버 url];
   }
 }
 ```
@@ -55,4 +59,14 @@ sudo systemctl start nginx
 ```sh
 curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
 sudo apt-get install -y nodejs
+```
+
+## 4. pm2 설치
+```
+sudo npm i pm2 -g 
+```
+
+## 5. server pm2 시작
+```
+sudo pm2 start npm --name "server" -- run start:prod
 ```
