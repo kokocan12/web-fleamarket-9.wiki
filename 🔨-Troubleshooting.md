@@ -1,1 +1,1 @@
-- 
+- [[Nestjs에서 모든 route에 prefix를 붙이는 방법]]
