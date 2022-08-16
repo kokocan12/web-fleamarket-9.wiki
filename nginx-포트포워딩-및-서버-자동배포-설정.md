@@ -1,3 +1,6 @@
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/49009864/184874639-100d04ab-15d8-4e01-a084-812bce63b0cf.png">
+
+
 ## 1. 프로젝트 Settings/Security/Actions/Repository secrets 설정.
 <img width="1278" alt="image" src="https://user-images.githubusercontent.com/49009864/184825278-943fc99e-0ac1-4310-b2a1-f637978670a9.png">
 <br/>
