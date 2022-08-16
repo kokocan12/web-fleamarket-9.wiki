@@ -1,8 +1,10 @@
 ## 1. 프로젝트 Settings/Security/Actions/Repository secrets 설정.
 <img width="1278" alt="image" src="https://user-images.githubusercontent.com/49009864/184825278-943fc99e-0ac1-4310-b2a1-f637978670a9.png">
 <br/>
-HOST: AWS 퍼블릭 주소
-USER: ubuntu
+
+- HOST: AWS 퍼블릭 주소
+- PRIVATE_KEY: aws 키 페어 값
+- USER: ubuntu
 
 ## 2. 우분투 업데이트 커맨드
 ```sh
