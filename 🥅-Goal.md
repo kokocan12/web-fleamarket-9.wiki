@@ -20,3 +20,4 @@
 - 테스트코드 작성해보기
   - util 함수 위주로
 - 사용할 작은 컴포넌트를 미리 만들어놓고 조합해서 UI 개발
+  - atomic design pattern
