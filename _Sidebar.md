@@ -6,5 +6,6 @@
 
 ## 🔨 Troubleshooting
 * [[Nestjs에서 모든 route에 prefix를 붙이는 방법]]
+* [[Nest.js - Passport.js를 이용한 인증]]
 
 ## [[🥅 Goal]]
