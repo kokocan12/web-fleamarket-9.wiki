@@ -5,7 +5,8 @@
 * [[사용자 이용흐름 설계 화면 및 URL 매핑 정보]]
 
 ## 🔨 Troubleshooting
-* [[Nestjs에서 모든 route에 prefix를 붙이는 방법]]
-* [[Nest.js - Passport.js를 이용한 인증]]
+* [[NestJS에서 모든 route에 prefix를 붙이는 방법]]
+* [[NestJS - Passport.js를 이용한 인증]]
+* [[NestJS - AWS S3 파일 업로드]]
 
 ## [[🥅 Goal]]
